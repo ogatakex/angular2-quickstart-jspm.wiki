@@ -99,18 +99,7 @@ Create `.babelrc`
 Create `gulpfile.babel.js`
 ```es6
 import gulp from 'gulp';
-import jspm from 'gulp-jspm';
-import useref from 'gulp-useref';
 import webserver from 'gulp-webserver';
-
-gulp.task('jspm', () => {
-	gulp.src('src/app/main.ts')
-		.pipe(jspm({
-			selfExecutingBundle: true,
-			minify: true
-		}))
-		.pipe(gulp.dest('dist/app'));
-});
 
 gulp.task('webserver', () => {
 	gulp.src('src')
@@ -121,8 +110,6 @@ gulp.task('webserver', () => {
 			open: true
 		}));
 });
-
-gulp.task('build', ['jspm']);
 ```
 
 Create `src/app/app.component.ts`

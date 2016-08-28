@@ -31,8 +31,9 @@ SystemJS.config transpiler (Babel, Traceur, TypeScript, None) [babel]: TypeScrip
 ```
 
 ```
-node_modules/.bin/jspm install npm:@angular/core
-node_modules/.bin/jspm install npm:@angular/platform-browser-dynamic
+node_modules/.bin/jspm install \
+	npm:@angular/core \
+	npm:@angular/platform-browser-dynamic
 ```
 
 tsconfig.json
@@ -63,7 +64,7 @@ typings.json
 ```
 
 ```
-node_modules\.bin\typings install
+node_modules/.bin/typings install
 ```
 
 src/app/app.component.ts

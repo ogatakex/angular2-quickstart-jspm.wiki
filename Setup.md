@@ -33,7 +33,8 @@ SystemJS.config transpiler (Babel, Traceur, TypeScript, None) [babel]: TypeScrip
 ```
 node_modules/.bin/jspm install \
 	npm:@angular/core \
-	npm:@angular/platform-browser-dynamic
+	npm:@angular/platform-browser-dynamic \
+	reflect-metadata
 ```
 
 tsconfig.json

@@ -4,15 +4,14 @@ npm init -y
 
 ```
 npm install \
-	babel-preset-es2015 \
-	babel-register \
-	gulp \
-	typings \
-	jspm@beta \
-	git+https://github.com/adamduren/gulp-jspm.git \
-	gulp-useref \
-	gulp-webserver \
-	--save-dev
+	babel-preset-es2015 --save-dev \
+	babel-register --save-dev \
+	gulp --save-dev \
+	typings --save-dev \
+	jspm@beta --save-dev \
+	git+https://github.com/adamduren/gulp-jspm.git --save-dev \
+	gulp-useref --save-dev \
+	gulp-webserver --save-dev
 ```
 
 ```

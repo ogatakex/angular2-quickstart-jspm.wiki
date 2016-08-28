@@ -35,6 +35,18 @@ node_modules/.bin/jspm install \
 	reflect-metadata
 ```
 
+src/jspm.config.js
+```javascript
+SystemJS.config({
+  ...
+  packages: {
+    "app": {
+      "defaultExtension": "ts"
+    }
+  }
+});
+```
+
 tsconfig.json
 ```json
 {

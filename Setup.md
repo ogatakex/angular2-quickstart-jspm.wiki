@@ -125,7 +125,7 @@ gulp.task('webserver', () => {
 gulp.task('build', ['jspm']);
 ```
 
-Create src/app/app.component.ts
+Create `src/app/app.component.ts`
 ```typescript
 import { Component } from '@angular/core';
 @Component({
@@ -135,7 +135,7 @@ import { Component } from '@angular/core';
 export class AppComponent { }
 ```
 
-Create src/app/app.module.ts
+Create `src/app/app.module.ts`
 ```typescript
 import { NgModule }      from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';

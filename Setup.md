@@ -104,21 +104,19 @@ import useref from 'gulp-useref';
 import webserver from 'gulp-webserver';
 
 gulp.task('jspm', () => {
-	gulp.src(paths.app + 'main.js')
+	gulp.src('src/app/main.ts')
 		.pipe(jspm({
-			selfExecutingBundle: true
+			selfExecutingBundle: true,
+			minify: true
 		}))
-		.pipe(gulp.dest(paths.dest + 'static/app'));
+		.pipe(gulp.dest('dist/app'));
 });
 
 gulp.task('webserver', () => {
 	gulp.src('src')
 		.pipe(webserver({
 			livereload: {
-				enable: true,
-				filter: (filename) => {
-					return !(filename.match(/.scss$/));
-				}
+				enable: true
 			},
 			open: true
 		}));

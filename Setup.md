@@ -45,7 +45,7 @@ SystemJS.config({
 });
 ```
 
-Edit package.json
+Edit `package.json`
 ```
 {
   ...
@@ -58,7 +58,7 @@ Edit package.json
 }
 ```
 
-Create tsconfig.json
+Create `tsconfig.json`
 ```json
 {
   "compilerOptions": {
@@ -74,7 +74,7 @@ Create tsconfig.json
 }
 ```
 
-Create typings.json
+Create `typings.json`
 ```json
 {
   "globalDependencies": {
@@ -89,14 +89,14 @@ Create typings.json
 node_modules/.bin/typings install
 ```
 
-Create .babelrc
+Create `.babelrc`
 ```json
 {
   "presets": ["es2015"]
 }
 ```
 
-Create gulpfile.babel.js
+Create `gulpfile.babel.js`
 ```es6
 import gulp from 'gulp';
 import jspm from 'gulp-jspm';
@@ -150,14 +150,14 @@ import { AppComponent }  from './app.component';
 export class AppModule { }
 ```
 
-Create src/app/main.ts
+Create `src/app/main.ts`
 ```typescript
 import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
 import { AppModule } from './app.module';
 platformBrowserDynamic().bootstrapModule(AppModule);
 ```
 
-Create src/index.html
+Create `src/index.html`
 ```html
 <html>
 	<head>

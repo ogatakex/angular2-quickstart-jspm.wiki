@@ -25,8 +25,6 @@ package.json directories.baseURL: src
 package.json configFiles folder [src\]:
 Use package.json configFiles.jspm:dev? [No]:
 SystemJS.config browser baseURL (optional): /
-SystemJS.config Node local project path [src\src\]: src
-SystemJS.config local package main [angular2-quickstart-jspm.js]:
 SystemJS.config transpiler (Babel, Traceur, TypeScript, None) [babel]: TypeScript
 ```
 

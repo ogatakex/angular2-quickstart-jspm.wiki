@@ -9,8 +9,6 @@ npm install \
 	gulp --save-dev \
 	typings --save-dev \
 	jspm@beta --save-dev \
-	git+https://github.com/adamduren/gulp-jspm.git --save-dev \
-	gulp-useref --save-dev \
 	gulp-webserver --save-dev
 ```
 
@@ -52,7 +50,9 @@ packages.json
 {
   ...
   "scripts": {
-    "prepublish": "typings install && jspm install"
+    "prepublish": "typings install && jspm install",
+    "start": "gulp webserver",
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   ...
 }

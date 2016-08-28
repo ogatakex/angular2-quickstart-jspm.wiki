@@ -20,12 +20,12 @@ node_modules/.bin/jspm init
 
 Configuration file jspm.config.js does not exist, create it? [Yes]:
 Init mode (Quick, Standard, Custom) [Quick]:
-Local package name (recommended, optional): angular2-quickstart-jspm
+Local package name (recommended, optional): app
 package.json directories.baseURL: src
 package.json configFiles folder [src\]:
 Use package.json configFiles.jspm:dev? [No]:
 SystemJS.config browser baseURL (optional): /
-SystemJS.config Node local project path [src\src\]:
+SystemJS.config Node local project path [src\src\]: ./
 SystemJS.config local package main [angular2-quickstart-jspm.js]:
 SystemJS.config transpiler (Babel, Traceur, TypeScript, None) [babel]: TypeScript
 ```

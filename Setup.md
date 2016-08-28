@@ -58,7 +58,7 @@ Edit package.json
 }
 ```
 
-tsconfig.json
+Create tsconfig.json
 ```json
 {
   "compilerOptions": {
@@ -74,7 +74,7 @@ tsconfig.json
 }
 ```
 
-typings.json
+Create typings.json
 ```json
 {
   "globalDependencies": {
@@ -89,14 +89,14 @@ typings.json
 node_modules/.bin/typings install
 ```
 
-.babelrc
+Create .babelrc
 ```json
 {
   "presets": ["es2015"]
 }
 ```
 
-gulpfile.babel.js
+Create gulpfile.babel.js
 ```es6
 import gulp from 'gulp';
 import jspm from 'gulp-jspm';
@@ -125,7 +125,7 @@ gulp.task('webserver', () => {
 gulp.task('build', ['jspm']);
 ```
 
-src/app/app.component.ts
+Create src/app/app.component.ts
 ```typescript
 import { Component } from '@angular/core';
 @Component({
@@ -135,7 +135,7 @@ import { Component } from '@angular/core';
 export class AppComponent { }
 ```
 
-src/app/app.module.ts
+Create src/app/app.module.ts
 ```typescript
 import { NgModule }      from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
@@ -150,14 +150,14 @@ import { AppComponent }  from './app.component';
 export class AppModule { }
 ```
 
-src/app/main.ts
+Create src/app/main.ts
 ```typescript
 import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
 import { AppModule } from './app.module';
 platformBrowserDynamic().bootstrapModule(AppModule);
 ```
 
-src/index.html
+Create src/index.html
 ```html
 <html>
 	<head>

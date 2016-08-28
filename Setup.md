@@ -32,7 +32,7 @@ node_modules/.bin/jspm install \
 	reflect-metadata
 ```
 
-src/jspm.config.js
+Edit src/jspm.config.js
 ```javascript
 SystemJS.config({
   ...
@@ -45,7 +45,7 @@ SystemJS.config({
 });
 ```
 
-packages.json
+Edit package.json
 ```
 {
   ...

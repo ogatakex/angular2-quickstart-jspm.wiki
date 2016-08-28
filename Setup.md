@@ -44,7 +44,18 @@ SystemJS.config({
       "defaultExtension": "ts"
     }
   }
+  ...
 });
+```
+
+packages.json
+```
+{
+  ...
+  "scripts": {
+    "prepublish": "typings install && jspm install"
+  },
+  ...
 ```
 
 tsconfig.json

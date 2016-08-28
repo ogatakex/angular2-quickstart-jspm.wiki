@@ -66,7 +66,7 @@ typings.json
 node_modules\.bin\typings install
 ```
 
-app/app.component.ts
+src/app/app.component.ts
 ```typescript
 import { Component } from '@angular/core';
 @Component({
@@ -76,7 +76,7 @@ import { Component } from '@angular/core';
 export class AppComponent { }
 ```
 
-app/app.module.ts
+src/app/app.module.ts
 ```typescript
 import { NgModule }      from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
@@ -91,14 +91,14 @@ import { AppComponent }  from './app.component';
 export class AppModule { }
 ```
 
-app/main.ts
+src/app/main.ts
 ```typescript
 import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
 import { AppModule } from './app.module';
 platformBrowserDynamic().bootstrapModule(AppModule);
 ```
 
-index.html
+src/index.html
 ```html
 <html>
   <head>

@@ -6,9 +6,9 @@ npm init -y
 npm install \
 	babel-preset-es2015 --save-dev \
 	babel-register --save-dev \
-	gulp --save-dev \
 	typings --save-dev \
 	jspm@beta --save-dev \
+	gulp --save-dev \
 	gulp-webserver --save-dev
 ```
 

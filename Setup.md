@@ -56,6 +56,7 @@ packages.json
     "prepublish": "typings install && jspm install"
   },
   ...
+}
 ```
 
 tsconfig.json
